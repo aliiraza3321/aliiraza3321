@@ -1,16 +1,22 @@
-## Hi there 👋
 
-<!--
-**aliiraza3321/aliiraza3321** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# aliiraza3321 | Ali Raza
 
-Here are some ideas to get you started:
+Official GitHub profile of Ali Raza (@aliiraza3321).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Ali Raza is a developer working on Android applications, Kotlin, web development, and desktop software.
+
+## Projects
+- DuoLink: Two screens. One system.
+- Web development and software projects.
+
+## Skills
+- Kotlin
+- Android Development
+- Java
+- HTML, CSS, JavaScript
+- React
+- Desktop Application Development
+
+## Links
+- GitHub: https://github.com/aliiraza3321
+- Portfolio: https://aliiraza.netlify.app/
